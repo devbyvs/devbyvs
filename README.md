@@ -168,7 +168,7 @@ Some websites and projects I've worked on:
 <p align="center">
   📍 Delhi, India &nbsp; • &nbsp; 💼 Full Stack Web Developer
   <br/>
-  📧 vivekiisindia@gmail.com
+  📧 buildbyvivek@gmail.com
   <br/>
   📱 +91 7763066634
   <br/>
