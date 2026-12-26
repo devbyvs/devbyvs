@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/devbyvs-banner.png" width="100%" alt="DevByVS - Full Stack Developer"/>
+</p>
+
 # 👋 Hey, I'm Vivek Kumar Sharma
 
 ### Full Stack Web Developer | PHP • Laravel • React.js • Next.js
