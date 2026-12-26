@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/devbyvs-banner.png" width="100%" alt="DevByVS - Full Stack Developer"/>
+  <img src="devbyvs-banner.png" width="100%" alt="DevByVS - Full Stack Developer"/>
 </p>
 
 # 👋 Hey, I'm Vivek Kumar Sharma
