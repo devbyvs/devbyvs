@@ -1,23 +1,34 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Vivek%20Kumar%20Sharma&fontSize=45&fontColor=ffffff)
+![header](https://capsule-render.vercel.app/api?type=venom&color=0:FF2D20,100:777BB4&height=220&section=header&text=devbyvs&fontSize=70&fontColor=ffffff)
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;PHP+%7C+Laravel+%7C+React.js+%7C+Next.js;Building+Scalable+Web+Applications)
+### Hello 👋 नमस्ते 🙏 مرحبا
 
-📍 Delhi, India &nbsp;•&nbsp; 💼 3+ Years Experience &nbsp;•&nbsp; 📚 Pursuing MCA
+# Vivek Kumar Sharma
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/vivek-kumar-sharma-3546b1252/)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=FF2D20&pause=1000&center=true&vCenter=true&width=600&lines=%24+php+artisan+serve+--developer%3DVivek;Full+Stack+Web+Developer+from+Delhi;I+build+websites+that+work+in+English+and+Arabic)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vivek-kumar-sharma-3546b1252/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivekiisindia@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## `GET /about`
 
-I’m a passionate Full Stack Web Developer who builds dynamic, responsive and business-oriented web applications, with a focus on **performance, usability and clean code**.
+```php
+return response()->json([
+    'name'       => 'Vivek Kumar Sharma',
+    'role'       => 'Full Stack Web Developer',
+    'location'   => 'Delhi, India',
+    'experience' => '3+ years',
+    'studying'   => 'MCA',
+    'mindset'    => 'Learn. Build. Improve. Repeat.',
+]);
+```
 
-## 🛠️ Tech Stack
+## `GET /stack`
 
 <div align="center">
 
@@ -27,29 +38,30 @@ I’m a passionate Full Stack Web Developer who builds dynamic, responsive and b
 
 </div>
 
-## 💼 What I Build
+## `GET /how-it-connects`
 
-| 🌐 Websites | ⚙️ Systems | 🔗 Integrations |
-|---|---|---|
-| Business & Corporate | Custom Admin Panels | REST APIs |
-| Dynamic Web Apps | Role-Based Access | Third-Party Services |
-| English & Arabic | Management Systems | Contact Forms & Email APIs |
-
-## 💡 Developer Mindset
-
-```js
-const vivek = {
-    role: "Full Stack Web Developer",
-    specialization: ["PHP", "Laravel", "React.js", "Next.js"],
-    passion: "Building impactful digital solutions",
-    mindset: "Learn. Build. Improve. Repeat."
-};
+```mermaid
+flowchart LR
+    A[👤 User] --> B[🎨 React / Next.js]
+    B --> C[⚙️ Laravel / Express API]
+    C --> D[(🗄️ MySQL)]
+    C --> E[📧 Email and third-party APIs]
 ```
+
+## `GET /services`
+
+| Route | What I Build |
+|---|---|
+| `/websites` | Business and corporate websites |
+| `/admin` | Custom admin panels and role-based access |
+| `/api` | REST APIs and third-party integrations |
+| `/ar` | Multilingual websites (English and Arabic) |
+| `/contact` | Contact forms and email API integrations |
 
 <div align="center">
 
-⭐ **Thanks for visiting! Let's connect.**
+### `200 OK` ✅ Thanks for visiting!
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:777BB4,100:FF2D20&height=100&section=footer)
 
 </div>
